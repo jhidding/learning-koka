@@ -100,5 +100,5 @@ pub fun game42(v : list<card>) : total list<(int, card)>
 // ~/~ end
 
 pub fun main()
-    println(shuffled-deck().list.game42)
+    shuffled-deck().list.game42.println
 // ~/~ end

@@ -1,5 +1,6 @@
 version = "2.4"
 watch_list = ["docs/*.md"]
+style = "basic"
 
 [[languages]]
 name = "Koka"
